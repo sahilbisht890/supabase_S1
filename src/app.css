@@ -1,0 +1,307 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #102a43;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 10%, #d6f5ff 0%, transparent 35%),
+    radial-gradient(circle at 85% 20%, #fbe5ff 0%, transparent 35%),
+    linear-gradient(135deg, #f7fbff 0%, #edf4ff 55%, #f9fbff 100%);
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.todo-card {
+  width: min(760px, 100%);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(16, 42, 67, 0.1);
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 18px 60px rgba(16, 42, 67, 0.12);
+  backdrop-filter: blur(6px);
+  animation: rise-in 350ms ease-out;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #486581;
+}
+
+h1 {
+  margin: 8px 0 16px;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.auth-card {
+  width: min(480px, 100%);
+}
+
+.auth-form {
+  display: grid;
+  gap: 10px;
+}
+
+.user-area {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.user-chip {
+  background: #edf4ff;
+  color: #1f3b57;
+  border: 1px solid #cddff3;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 10px;
+}
+
+.add-form {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.form-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+}
+
+.todo-input {
+  width: 100%;
+  border: 1px solid #b7cbe3;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 0.98rem;
+  background: #fff;
+  color: #102a43;
+}
+
+.todo-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.status-text {
+  margin: 6px 0 0;
+  color: #334e68;
+  font-weight: 600;
+}
+
+.status-error {
+  color: #a61b1b;
+}
+
+.empty-state {
+  border: 1px dashed #9fb3c8;
+  border-radius: 12px;
+  padding: 18px;
+  background: #f7fbff;
+}
+
+.empty-state h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.empty-state p {
+  margin: 0;
+  color: #486581;
+}
+
+.todo-list {
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffffff 0%, #f2f8ff 100%);
+  border: 1px solid #d9e7f7;
+}
+
+.todo-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+}
+
+.todo-details {
+  flex: 1;
+}
+
+.todo-id {
+  min-width: 52px;
+  text-align: center;
+  font-weight: 700;
+  color: #1f3b57;
+  background: #e8f0fb;
+  border-radius: 999px;
+  padding: 4px 8px;
+}
+
+.todo-name {
+  font-size: 1rem;
+  color: #102a43;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.todo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.meta-pill {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #334e68;
+  border: 1px solid #cddff3;
+  background: #f6faff;
+  border-radius: 999px;
+  padding: 4px 10px;
+}
+
+.form-grid-inline {
+  grid-template-columns: 1.7fr 1fr 1fr;
+}
+
+.todo-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: 1px solid #b7cbe3;
+  background: #fff;
+  color: #1f3b57;
+  border-radius: 9px;
+  padding: 7px 11px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover:enabled {
+  background: #edf4ff;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.btn-primary {
+  border-color: #3b82f6;
+  background: #3b82f6;
+  color: #fff;
+}
+
+.btn-primary:hover:enabled {
+  background: #2f6ed2;
+}
+
+.btn-danger {
+  border-color: #ef4444;
+  color: #b42318;
+}
+
+.btn-danger:hover:enabled {
+  background: #fff1f2;
+}
+
+.btn-link {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  padding: 8px 0 0;
+}
+
+.btn-link:hover:enabled {
+  background: transparent;
+  color: #1d4ed8;
+}
+
+.full-width {
+  width: 100%;
+}
+
+@media (max-width: 680px) {
+  .card-top {
+    flex-direction: column;
+  }
+
+  .user-area {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .add-form {
+    flex-direction: column;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .todo-item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .todo-main {
+    flex-direction: column;
+  }
+
+  .todo-actions {
+    margin-left: 0;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
